@@ -1,0 +1,30 @@
+California Roll,"sushi rice;nori;imitation crab;avocado;cucumber;sesame seeds",2.80
+Spicy Tuna Roll,"sushi rice;nori;tuna;spicy mayo;sriracha;green onion",4.20
+Salmon Nigiri,"sushi rice;salmon",2.50
+Tuna Nigiri,"sushi rice;tuna",2.90
+Eel Roll,"sushi rice;nori;eel;eel sauce;cucumber",5.10
+Dragon Roll,"sushi rice;nori;eel;cucumber;avocado;eel sauce",6.20
+Rainbow Roll,"sushi rice;nori;crab;cucumber;avocado;tuna;salmon;shrimp",6.80
+Philadelphia Roll,"sushi rice;nori;salmon;cream cheese;cucumber",3.90
+Shrimp Tempura Roll,"sushi rice;nori;shrimp tempura;avocado;cucumber;tempura flakes",4.70
+Spider Roll,"sushi rice;nori;soft-shell crab;lettuce;cucumber;spicy mayo",6.50
+Vegetable Roll,"sushi rice;nori;cucumber;avocado;carrot;pickled radish",2.20
+Cucumber Roll,"sushi rice;nori;cucumber",1.40
+Avocado Roll,"sushi rice;nori;avocado",1.90
+Salmon Avocado Roll,"sushi rice;nori;salmon;avocado",4.10
+Tuna Avocado Roll,"sushi rice;nori;tuna;avocado",4.40
+Yellowtail Roll,"sushi rice;nori;yellowtail;green onion",5.00
+Alaska Roll,"sushi rice;nori;salmon;avocado;cucumber",4.30
+Boston Roll,"sushi rice;nori;shrimp;avocado;cucumber",4.00
+Dynamite Roll,"sushi rice;nori;shrimp tempura;avocado;cucumber;spicy mayo",4.90
+Futomaki,"sushi rice;nori;egg omelet;cucumber;shiitake mushrooms;spinach;pickled radish",3.10
+Tekka Maki,"sushi rice;nori;tuna",3.60
+Kappa Maki,"sushi rice;nori;cucumber",1.50
+Unagi Nigiri,"sushi rice;eel;eel sauce",3.80
+Tamago Nigiri,"sushi rice;tamago;nori",1.80
+Ikura Gunkan,"sushi rice;nori;salmon roe",4.60
+Toro Nigiri,"sushi rice;fatty tuna",6.80
+Scallop Roll,"sushi rice;nori;scallops;spicy mayo;cucumber",5.20
+King Crab Roll,"sushi rice;nori;king crab;avocado;cucumber",7.40
+Soft Shell Crab Roll,"sushi rice;nori;soft-shell crab;lettuce;cucumber",6.10
+Salmon Skin Roll,"sushi rice;nori;salmon skin;cucumber;eel sauce",2.70
